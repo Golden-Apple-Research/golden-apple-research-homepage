@@ -34,7 +34,7 @@
     "@tanstack/solid-db": "^0.2.13",
     "@tanstack/solid-query": "^5.90.26",
     "@tanstack/solid-router": "^1.167.0",
-    "@tanstack/solid-start": "^1.166.11",
+    "@tanstack/solid-start": "^1.168.57",
     "@tanstack/solid-table": "^8.21.3",
     "@tanstack/solid-virtual": "^3.13.22",
     "@tanstack/start-static-server-functions": "^1.166.10",
